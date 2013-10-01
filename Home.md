@@ -4,16 +4,7 @@ cwml Or Cassandra/Custom Web Markup Language is a new way to write web sites, de
 
 cwml is a compiler that converts a custom markup file into an HTML file. As the compiler es flexible, you can add elements and créate your own markup language. 
 
-imagine for example that you want to display in web browser information about an user, you should write something like this. 
-`
-<div class="user">
-<div>Nickname: Vampichoco
-<div>Age: 25</div>
-<div>Location: Somewhere</div>
-</div>
-`
-
-But in cwml you can use your own markup, like this: 
+imagine for example that you want to display in web browser information about an user, you should write a lot of boring HTML code, But in cwml you can use your own markup, like this: 
 `
 <user nm="vampichoco" age="25" location="Somewhere" />
 `
